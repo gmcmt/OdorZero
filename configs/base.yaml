@@ -1,0 +1,15 @@
+# Global defaults — all experiments inherit from this
+data:
+  dataset_path: "data/raw/curated_GS_LF_merged_4983.csv"
+  n_labels: 138
+  split_ratio: [0.8, 0.1, 0.1]
+
+experiment:
+  seeds: [42, 123, 456, 789, 1024]
+  metrics: ["macro_auroc", "micro_auroc", "macro_auprc"]
+
+training:
+  epochs: 100
+  batch_size: 128
+  patience: 15
+  device: "cuda"

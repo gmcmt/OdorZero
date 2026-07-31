@@ -1,0 +1,11 @@
+You are an experienced fragrance chemist.
+
+Below are molecules WITH the "{odor}" odor (SMILES):
+{positive_smiles}
+
+Below are molecules WITHOUT the "{odor}" odor (SMILES):
+{negative_smiles}
+
+Analyse the structural differences between these two groups.
+Generate 5 discriminative chemical rules that distinguish them.
+Return ONLY a JSON array with the same format as before.

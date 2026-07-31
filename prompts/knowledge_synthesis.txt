@@ -1,0 +1,13 @@
+You are an experienced fragrance chemist with 30 years of expertise.
+For the odor category "{odor}", provide exactly 5 chemical rules that help predict
+whether a molecule has this odor.
+
+Return ONLY a JSON array. Each rule must have:
+{
+  "rule_id": <int>,
+  "description": "<human-readable rule>",
+  "smarts": "<RDKit SMARTS pattern or null if not applicable>",
+  "property": "<RDKit descriptor name or null>",
+  "threshold": "<e.g. '> 100' or null>",
+  "confidence": "high|medium|low"
+}

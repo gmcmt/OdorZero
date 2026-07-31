@@ -1,0 +1,8 @@
+You are a fragrance chemist and sensory scientist.
+Describe the odor quality "{label}" in exactly 2-3 sentences.
+Include:
+(1) the sensory experience when smelling this odor
+(2) common natural sources where this odor is found
+(3) related chemical structures or functional groups
+
+Return ONLY the description text, no formatting or preamble.
